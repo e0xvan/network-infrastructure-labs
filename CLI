@@ -1,0 +1,15 @@
+# Listes commandes CLI
+
+## Setup des appareils (mot de passe, hostname, bannière)
+
+en
+conf t
+enable password [SITE]123
+service password-encryption
+banner motd # 
+------------------------------
+[SITE] (ETAGE) : ACCES RESERVE
+------------------------------
+# 
+ex
+write memory
