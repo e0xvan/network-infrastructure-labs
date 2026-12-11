@@ -1,0 +1,36 @@
+<h1>Listes commandes CLI</h1>
+
+Setup des appareils (mot de passe, hostname, bannière)
+
+en
+conf t
+no ip domain-lookup
+enable password [SITE]123
+service password-encryption
+banner motd # 
+------------------------------
+[SITE] (ETAGE) : ACCES RESERVE
+------------------------------
+# 
+ex
+write memory`
+
+## Configuration CLI des switchs de niveau 2
+
+### Configuration VLAN 10 — POSTES sur les ports FastEthernet0/1-4
+
+interface FastEthernet0/1
+ switchport access vlan 10
+ switchport mode access
+
+interface FastEthernet0/2
+ switchport access vlan 10
+ switchport mode access
+
+interface FastEthernet0/3
+ switchport access vlan 10
+ switchport mode access
+
+interface FastEthernet0/4
+ switchport access vlan 10
+ switchport mode access
